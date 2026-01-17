@@ -1,0 +1,8 @@
+{
+  "name": "MojaConnect ISP Manager",
+  "description": "A comprehensive WiFi Captive Portal and ISP management system featuring MikroTik integration, M-Pesa payments, and Ad-based rewards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
